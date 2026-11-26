@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     siteName: 'Xưởng In Ấn Gia Công VNPIS',
     images: [
       {
-        url: '/images/screen-printing-bags.jpg',
+        url: '/images/screen-printing-bags.webp',
         width: 1200,
         height: 630,
         alt: 'Dịch vụ gia công in lụa tròn phẳng bao bì hộp giấy túi giấy tại VNPIS',
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     title: 'Gia Công In Lụa Tròn 360 Độ, In Lụa Phẳng, Bao Bì Hộp Giấy & Gia Công Sau In',
     description:
       'Xưởng in ấn gia công VNPIS chuyên in lụa chai lọ mỹ phẩm, chai thủy tinh, mặt máy CNC, bao bì hộp giấy, túi giấy, tem nhãn decal và gia công sau in.',
-    images: ['/images/screen-printing-bags.jpg'],
+    images: ['/images/screen-printing-bags.webp'],
   },
 };
 
@@ -226,7 +226,7 @@ export default function InLuaPage() {
         {/* Illustrative Image */}
         <div className="mb-16 rounded-3xl overflow-hidden shadow-lg border border-slate-200 max-w-4xl mx-auto">
           <img
-            src="/images/screen-printing-bags.jpg"
+            src="/images/screen-printing-bags.webp"
             alt="Dịch vụ gia công in lụa túi giấy bao bì hộp giấy chai lọ tại xưởng VNPIS"
             className="w-full h-auto object-cover"
           />
@@ -373,7 +373,7 @@ export default function InLuaPage() {
                   controls
                   preload="metadata"
                   className="w-full aspect-video object-cover"
-                  poster="/images/screen-printing-bags.jpg"
+                  poster="/images/screen-printing-bags.webp"
                 >
                   <source src="/media/machines/sj/sj-ss250-3-wine-box.mp4" type="video/mp4" />
                   Trình duyệt của bạn không hỗ trợ phát video.

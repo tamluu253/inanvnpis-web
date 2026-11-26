@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     siteName: 'Xưởng In Ấn Gia Công VNPIS',
     images: [
       {
-        url: '/images/qr-code-printing.jpg',
+        url: '/images/qr-code-printing.webp',
         width: 1200,
         height: 630,
         alt: 'Dịch vụ gia công in kỹ thuật số và mã QR Code biến đổi VDP tại xưởng VNPIS',
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     title: 'Gia Công In Kỹ Thuật Số, In Mã QR Biến Đổi (VDP) & Số Nhảy Serial Chống Giả',
     description:
       'Xưởng in ấn gia công VNPIS chuyên in mã QR biến đổi, tem QR code chống giả, số nhảy serial number, thẻ cào biến đổi, tem truy xuất nguồn gốc.',
-    images: ['/images/qr-code-printing.jpg'],
+    images: ['/images/qr-code-printing.webp'],
   },
 };
 
@@ -222,7 +222,7 @@ export default function InKyThuatSoPage() {
         {/* Illustrative Image */}
         <div className="mb-16 rounded-3xl overflow-hidden shadow-lg border border-slate-200 max-w-4xl mx-auto">
           <img
-            src="/images/qr-code-printing.jpg"
+            src="/images/qr-code-printing.webp"
             alt="Dịch vụ gia công in kỹ thuật số và mã QR Code biến đổi VDP trên tem nhãn decal bao bì hộp giấy"
             className="w-full h-auto object-cover"
           />

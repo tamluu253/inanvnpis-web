@@ -23,7 +23,7 @@ publisher_mst: 0318266611
 status: published
 draft: false
 slug: gia-cong-in-tampon-linh-kien-nhua-abs
-image: /images/services/industrial-contract-printing-workshop-vnpis.jpg
+image: /images/services/industrial-contract-printing-workshop-vnpis.webp
 ---
 > **Tóm Tắt Nhanh (Key Takeaways):** Dịch vụ gia công in tampon phím bấm, vỏ thiết bị điện, công tắc ổ cắm, điều khiển từ xa và linh kiện nhựa ABS/PC tại TP.HCM của Xưởng VNPIS đáp ứng tiêu chuẩn công nghiệp điện tử FDI: độ chính xác vị trí ±0.02mm, mực Halogen-Free (< 900 ppm Br/Cl), vượt qua bài test mài mòn RCA Abrasion 300 vòng và test cồn IPA 500 chu kỳ.
 

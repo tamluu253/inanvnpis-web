@@ -37,7 +37,7 @@ const factoryVideos = [
     description:
       'Dây chuyền gia công in tampon 4 màu chồng màu chính xác ±0.05mm trên linh kiện nhựa và đồ gia dụng tại xưởng in ấn gia công VNPIS.',
     videoUrl: '/media/machines/hj-4color.mp4',
-    thumbnailUrl: 'https://www.inanvnpis.com/images/pad-printing-cups.jpg',
+    thumbnailUrl: 'https://www.inanvnpis.com/images/pad-printing-cups.webp',
     uploadDate: '2026-01-15T08:00:00+07:00',
   },
   {
@@ -47,7 +47,7 @@ const factoryVideos = [
     description:
       'Quá trình kéo lụa nhũ kim và phủ UV cục bộ sắc nét trên vỏ hộp rượu và bao bì hộp giấy cao cấp bằng máy in lụa bán tự động tại xưởng VNPIS.',
     videoUrl: '/media/machines/sj/sj-ss250-3-wine-box.mp4',
-    thumbnailUrl: 'https://www.inanvnpis.com/images/screen-printing-bags.jpg',
+    thumbnailUrl: 'https://www.inanvnpis.com/images/screen-printing-bags.webp',
     uploadDate: '2026-01-20T08:00:00+07:00',
   },
   {
@@ -77,7 +77,7 @@ const factoryVideos = [
     description:
       'Hệ thống in lụa xoay tròn tốc độ cao chuyên dụng cho thân bút quà tặng doanh nghiệp, vỏ ống son mỹ phẩm, ống nghiệm y tế và lọ serum.',
     videoUrl: '/media/machines/sanjin-150x400-pen.mp4',
-    thumbnailUrl: 'https://www.inanvnpis.com/images/pad-printing-cups.jpg',
+    thumbnailUrl: 'https://www.inanvnpis.com/images/pad-printing-cups.webp',
     uploadDate: '2026-02-18T08:00:00+07:00',
   },
   {

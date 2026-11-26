@@ -23,7 +23,7 @@ publisher_mst: 0318266611
 status: published
 draft: false
 slug: tieu-chuan-tiep-nhan-ban-ve-duyet-mau-in-test
-image: /images/services/industrial-contract-printing-workshop-vnpis.jpg
+image: /images/services/industrial-contract-printing-workshop-vnpis.webp
 ---
 > **Tóm Tắt Nhanh (Key Takeaways):** Tiêu chuẩn tiếp nhận bản vẽ thiết kế Vector (AI, PDF, CDR, EPS), tách màu tram/Pantone, thiết kế đồ gá định vị Jig 3D và quy trình duyệt mẫu in test thực tế (Golden Sample) trong vòng 24 giờ tại Xưởng VNPIS giúp doanh nghiệp loại bỏ hoàn toàn rủi ro sai lệch kích thước, sai mã màu thương hiệu trước khi sản xuất hàng loạt.
 

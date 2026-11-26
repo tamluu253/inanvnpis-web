@@ -96,7 +96,7 @@ export default function LandingPage({
   solutions,
   industries,
   features,
-  image = '/images/pad-printing-cups.jpg',
+  image = '/images/pad-printing-cups.webp',
 }: LandingPageProps) {
   const displayPainPoints =
     painPoints && painPoints.length > 0 ? painPoints : DEFAULT_PAIN_POINTS;

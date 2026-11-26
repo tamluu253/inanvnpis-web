@@ -23,7 +23,7 @@ publisher_mst: 0318266611
 status: published
 draft: false
 slug: in-uv-du-lieu-bien-doi-vdp-qr-code
-image: /images/services/industrial-contract-printing-workshop-vnpis.jpg
+image: /images/services/industrial-contract-printing-workshop-vnpis.webp
 ---
 > **Tóm Tắt Nhanh (Key Takeaways):** Dịch vụ in UV dữ liệu biến đổi VDP (Variable Data Printing) tại Xưởng VNPIS chuyên gia công in mã QR biến đổi, in số nhảy Serial, in tem QR code chống giả, mã vạch GS1 DataMatrix / Code 128 và thẻ cào trúng thưởng với tốc độ 80–150 m/phút trên đầu phun Piezo Ricoh Gen6 / Kyocera, tích hợp Camera Vision kiểm tra cấp độ đọc chuẩn ISO/IEC 15415 Grade A và cam kết 100% không trùng mã.
 

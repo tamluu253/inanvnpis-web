@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   
   const isDraft = meta.draft === true || meta.status === 'draft';
   const canonicalUrl = `https://www.inanvnpis.com/${resolvedParams.slug}`;
-  const ogImage = meta.image || '/images/pad-printing-cups.jpg';
+  const ogImage = meta.image || '/images/pad-printing-cups.webp';
   const keywords = Array.isArray(meta.keywords)
     ? meta.keywords
     : typeof meta.keywords === 'string'

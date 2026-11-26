@@ -66,7 +66,7 @@
     "maxSpeed": "1,400 sản phẩm/giờ",
     "plateSize": "100 x 250 mm",
     "drive": "Khí nén 5-7 bar + Bàn trượt Shuttle tự động",
-    "image": "/images/printers/mc/mc-6cdbb1.jpeg",
+    "image": "/images/printers/mc/mc-6cdbb1.webp",
     "video": "/media/machines/mc-150x150-2color.mp4",
     "features": [
       "Vùng in tối đa: 70 x 120 mm, trang bị 2 cốc mực kín độc lập",
@@ -180,7 +180,7 @@
     "maxSpeed": "400 sản phẩm/giờ",
     "plateSize": "100 x 200 mm",
     "drive": "Khí nén + Hệ thống trượt đa trạm",
-    "image": "/images/printers/mc/mc-0c7fc1.jpeg",
+    "image": "/images/printers/mc/mc-0c7fc1.webp",
     "video": "",
     "features": [
       "Vùng in mở rộng: 70 x 170 mm, đáp ứng các thiết kế logo khổ dài",

@@ -24,7 +24,7 @@ publisher_mst: 0318266611
 status: published
 draft: false
 slug: bang-bao-gia-gia-cong-in-an-b2b-so-luong-lon
-image: /images/services/industrial-contract-printing-workshop-vnpis.jpg
+image: /images/services/industrial-contract-printing-workshop-vnpis.webp
 ---
 > **Tóm Tắt Nhanh (Key Takeaways):** Bảng báo giá gia công in ấn B2B theo bậc số lượng từ 1.000 đến 1.000.000+ sản phẩm tại Xưởng In Ấn Gia Công VNPIS: đơn giá in tampon gia công từ 120đ – 650đ/lượt, in lụa gia công chai lọ từ 350đ – 1.400đ/sp, in mã QR biến đổi & in số nhảy VDP từ 80đ – 320đ/mã. Miễn phí 100% chi phí làm khuôn bản thép Cliché / khung lụa cho đơn hàng từ 20.000 pcs và hỗ trợ in test mẫu 3M miễn phí trong 24h.
 

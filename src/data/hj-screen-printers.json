@@ -10,7 +10,7 @@
     "airPressure": "5 - 7 bar",
     "weight": "110 kg",
     "power": "220V / 50Hz / 50W",
-    "image": "/images/screen-printers/hj/hs-260p-user.jpg"
+    "image": "/images/screen-printers/hj/hs-260p-user.webp"
   },
   {
     "model": "HS-350P",
@@ -23,7 +23,7 @@
     "airPressure": "5 - 7 bar",
     "weight": "145 kg",
     "power": "220V / 50Hz / 60W",
-    "image": "/images/screen-printers/hj/hs-350p-user.jpg"
+    "image": "/images/screen-printers/hj/hs-350p-user.webp"
   },
   {
     "model": "HS-500P",

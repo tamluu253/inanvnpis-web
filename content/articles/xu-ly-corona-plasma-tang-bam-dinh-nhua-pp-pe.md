@@ -24,7 +24,7 @@ publisher_mst: 0318266611
 status: published
 draft: false
 slug: xu-ly-corona-plasma-tang-bam-dinh-nhua-pp-pe
-image: /images/services/industrial-contract-printing-workshop-vnpis.jpg
+image: /images/services/industrial-contract-printing-workshop-vnpis.webp
 ---
 > **Tóm Tắt Nhanh (Key Takeaways):** Quy trình xử lý hoạt hóa bề mặt bằng tia lửa điện cao tần Corona, Plasma lạnh áp suất khí quyển (Atmospheric Cold Plasma), khò lửa Flame Treatment và hóa chất Primer P3 nhằm nâng năng lượng bề mặt phôi nhựa trơ PP, PE, HDPE, POM, Silicone từ 28–31 dynes/cm lên 44–56 dynes/cm, giúp mực in tampon, in lụa và in UV bám dính vĩnh viễn.
 

@@ -24,7 +24,7 @@ publisher_mst: 0318266611
 status: published
 draft: false
 slug: gia-cong-in-tem-nhan-kim-loai-nameplate-nhom
-image: /images/services/industrial-contract-printing-workshop-vnpis.jpg
+image: /images/services/industrial-contract-printing-workshop-vnpis.webp
 ---
 > **Tóm Tắt Nhanh (Key Takeaways):** Gia công in tem nhãn kim loại, Nameplate nhôm Anod (Anodized Aluminum), tem thông số động cơ Inox 304 và mặt máy công nghiệp tại Xưởng VNPIS: kết hợp công nghệ in lụa phẳng độ chính xác cao, ăn mòn hóa học/khắc laser và in mã QR/Serial biến đổi chịu tia UV ngoài trời, dầu nhớt thủy lực và sương muối trên 5 năm.
 

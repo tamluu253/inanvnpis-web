@@ -26,7 +26,7 @@ publisher_mst: 0318266611
 status: published
 draft: false
 slug: quy-trinh-qa-qc-kiem-soat-in-an-b2b
-image: /images/services/industrial-contract-printing-workshop-vnpis.jpg
+image: /images/services/industrial-contract-printing-workshop-vnpis.webp
 ---
 > **Tóm Tắt Nhanh (Key Takeaways):** Quy trình QA/QC kiểm soát chất lượng in ấn B2B nghiêm ngặt tại Xưởng VNPIS áp dụng tiêu chuẩn lấy mẫu quốc tế ISO 2859-1 (AQL Level II: Critical 0, Major 0.65, Minor 1.5) kết hợp 5 cổng kiểm định bắt buộc: đo sức căng bề mặt Dyne Test, so màu quang phổ ΔE < 1.5, test bám dính băng keo Cross-Hatch ASTM D3359 5B, test chà cồn IPA và kiểm tra ngoại quan 100% trước khi đóng thùng.
 

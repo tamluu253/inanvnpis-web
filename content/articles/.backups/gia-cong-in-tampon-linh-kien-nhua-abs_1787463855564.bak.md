@@ -13,7 +13,7 @@ schema_type: "TechnicalArticle"
 publisher_mst: "0318266611"
 status: "draft"
 draft: true
-image: "/images/services/industrial-contract-printing-workshop-vnpis.jpg"
+image: "/images/services/industrial-contract-printing-workshop-vnpis.webp"
 mediaExt: ".jpg"
 tags:
   - "gia công in tampon linh kiện nhựa"
@@ -29,7 +29,7 @@ slug: "gia-cong-in-tampon-linh-kien-nhua-abs"
 
 # Dịch Vụ Gia Công In Tampon Phím Bấm & Linh Kiện Nhựa ABS Tại TP.HCM
 
-![Xưởng gia công in ấn B2B VNPIS Bình Chánh công suất 100.000 sản phẩm/ngày](/images/services/industrial-contract-printing-workshop-vnpis.jpg)
+![Xưởng gia công in ấn B2B VNPIS Bình Chánh công suất 100.000 sản phẩm/ngày](/images/services/industrial-contract-printing-workshop-vnpis.webp)
 *Xưởng gia công in ấn B2B VNPIS Bình Chánh công suất 100.000 sản phẩm/ngày - Hotline hỗ trợ kỹ thuật: Mr. Giang (In Lụa): 0901 826 344 | Mr. Tâm (In Pad & In KTS): 0901 836 344*
 
 ## 1. Đặt Vấn Đề Kỹ Thuật & Tầm Quan Trọng Của "gia công in tampon linh kiện nhựa" Trong Sản Xuất B2B
@@ -100,7 +100,7 @@ Vào tháng 06/2026, xưởng sản xuất linh kiện điện tử phụ trợ 
 1. Năng lượng bề mặt của lớp mạ crom chỉ đạt 34 dynes/cm (dưới ngưỡng tối thiểu 42 dynes/cm) do dư lượng dầu bôi trơn khuôn ép.
 2. Sử dụng đầu in silicon thông thường có độ cứng Shore 60A quá cao làm kẹt bóng khí tại góc bo R = 1.2 mm.
 **Giải pháp khắc phục của VNPIS:** Tích hợp đầu khò Plasma lạnh xử lý online đạt 46 dynes/cm, chuyển sang sử dụng Silicon Pad hình nón Shore 40A và mực chuyên dụng Henkey PET8000 pha Hardener 8000B tỷ lệ 10:1. Kết quả sau 4 giờ tinh chỉnh: Tỷ lệ lỗi giảm xuống **0.02%**, độ bám dính đạt chuẩn ASTM D3359 5B sau khi test cồn 90 độ 200 lần, giúp nhà máy kịp tiến độ giao hàng xuất khẩu.
-![Đo kiểm thực tế tại xưởng VNPIS](/images/services/industrial-contract-printing-workshop-vnpis.jpg)
+![Đo kiểm thực tế tại xưởng VNPIS](/images/services/industrial-contract-printing-workshop-vnpis.webp)
 *Quy trình kiểm tra độ bám dính và sắc nét quang học tại Xưởng Kỹ Thuật VNPIS Bình Chánh.*
 
 > 📸 **Kho Tư Liệu Thực Tế Xưởng & Phòng Lab VNPIS:** Quý khách có thể xem thêm hình ảnh đo kiểm, thiết bị Cosota và video vận hành thực tế tại [Album Google Photos Kỹ Thuật VNPIS](https://photos.app.goo.gl/kPD1SGCep48iNQFj9).
@@ -190,7 +190,7 @@ Quý khách hàng, xưởng in và đối tác OEM vui lòng để lại thông 
   "headline": "Dịch Vụ Gia Công In Tampon Phím Bấm & Linh Kiện Nhựa ABS Tại TP.HCM",
   "description": "Phân tích chuyên sâu về gia công in tampon linh kiện nhựa bởi Kỹ Sư Trưởng VNPIS.",
   "image": [
-    "https://inanvnpis.com/images/services/industrial-contract-printing-workshop-vnpis.jpg"
+    "https://inanvnpis.com/images/services/industrial-contract-printing-workshop-vnpis.webp"
   ],
   "datePublished": "2026-08-23T05:42:10.290Z",
   "dateModified": "2026-08-23T05:42:10.290Z",

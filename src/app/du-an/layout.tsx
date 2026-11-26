@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     siteName: 'Xưởng In Ấn Gia Công VNPIS',
     images: [
       {
-        url: '/images/pad-printing-cups.jpg',
+        url: '/images/pad-printing-cups.webp',
         width: 1200,
         height: 630,
         alt: 'Dự án in ấn gia công thực tế tại xưởng VNPIS',

@@ -23,7 +23,7 @@ publisher_mst: 0318266611
 status: published
 draft: false
 slug: dich-vu-in-uv-noi-3d-phu-bong-varnish
-image: /images/services/industrial-contract-printing-workshop-vnpis.jpg
+image: /images/services/industrial-contract-printing-workshop-vnpis.webp
 ---
 > **Tóm Tắt Nhanh (Key Takeaways):** Dịch vụ in UV nổi 3D (3D Embossed UV) và phủ bóng Varnish định hình (Spot UV) lên hộp quà tặng cao cấp, vỏ hộp mỹ phẩm, bình giữ nhiệt và sản phẩm nhựa/kim loại tại Xưởng VNPIS sử dụng hệ thống đầu phun Piezo Ricoh Gen6 xếp chồng đa lớp mực UV Clear Varnish kết hợp đèn UV LED 395nm tạo hiệu ứng nổi khối chạm tay sang trọng.
 

@@ -24,7 +24,7 @@ publisher_mst: 0318266611
 status: published
 draft: false
 slug: thu-nghiem-bam-dinh-cross-hatch-astm-d3359
-image: /images/services/industrial-contract-printing-workshop-vnpis.jpg
+image: /images/services/industrial-contract-printing-workshop-vnpis.webp
 ---
 > **Tóm Tắt Nhanh (Key Takeaways):** Hướng dẫn tiêu chuẩn thử nghiệm độ bền bám dính màng mực in và lớp phủ công nghiệp bằng phương pháp cắt ô lưới Cross-Hatch Tape Test theo ASTM D3359 (tương đương ISO 2409) tại Phòng Lab VNPIS: phân biệt phương pháp A (X-cut) và phương pháp B (lưới 6×6 hoặc 11×11 đường cắt cách nhau 1mm/2mm), quy trình dán giật băng keo 3M 600/610 và giải pháp kỹ thuật đạt cấp độ 5B (ISO Class 0).
 

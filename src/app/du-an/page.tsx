@@ -10,7 +10,7 @@ const portfolioProjects = [
     id: 1,
     title: 'Gia Công In Tampon Logo Đa Sắc Trên Ly Nhựa, Tô Chén & Nắp Chai',
     category: 'Gia Công In Tampon',
-    image: '/images/pad-printing-cups.jpg',
+    image: '/images/pad-printing-cups.webp',
     description:
       'Dự án in ấn gia công bằng công nghệ in Tampon 4 màu tự động trên bề mặt cong của ly nhựa PP/PET, tô chén Melamine và nắp chai nước giải khát với độ bám dính đạt chuẩn 3M 5B.',
   },
@@ -18,7 +18,7 @@ const portfolioProjects = [
     id: 2,
     title: 'In Bao Bì Hộp Giấy, In Túi Giấy & Gia Công In Lụa Thương Hiệu',
     category: 'In Lụa & Bao Bì Sau In',
-    image: '/images/screen-printing-bags.jpg',
+    image: '/images/screen-printing-bags.webp',
     description:
       'Sản xuất trọn gói in túi giấy Kraft/Couche, in bao bì hộp giấy quà tặng kết hợp gia công in lụa và gia công sau in (ép kim logo, ép nhũ nóng, phủ UV định hình) sắc nét.',
   },
@@ -26,7 +26,7 @@ const portfolioProjects = [
     id: 3,
     title: 'In Tem Nhãn Decal Mã QR Code Biến Đổi (VDP) & Số Nhảy Chống Giả',
     category: 'In KTS & QR Code VDP',
-    image: '/images/qr-code-printing.jpg',
+    image: '/images/qr-code-printing.webp',
     description:
       'Gia công in kỹ thuật số UV Single Pass mã QR Code biến đổi, số Serial nhảy liên tục và mã vạch GS1 trên tem nhãn decal, thẻ cào và bao bì hộp giấy dược phẩm tích hợp Camera Vision.',
   },

@@ -23,7 +23,7 @@ publisher_mst: 0318266611
 status: published
 draft: false
 slug: in-lua-tagless-nhan-co-ao-thun
-image: /images/services/industrial-contract-printing-workshop-vnpis.jpg
+image: /images/services/industrial-contract-printing-workshop-vnpis.webp
 ---
 > **Tóm Tắt Nhanh (Key Takeaways):** Dịch vụ gia công in lụa và in tampon Tagless nhãn cổ áo thun, đồ thể thao, đồ lót và quần áo trẻ sơ sinh tại Xưởng VNPIS sử dụng mực in vải cao cấp Afford KT1 (Tây Ban Nha) và Dubuit TL4-PAD đạt chứng nhận quốc tế OEKO-TEX Eco Passport & ZDHC MRSL Level 3, cam kết độ bền giặt trên 50 chu kỳ máy giặt công nghiệp ở 60°C mà không nứt gãy.
 

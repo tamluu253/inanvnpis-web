@@ -24,7 +24,7 @@ publisher_mst: 0318266611
 status: published
 draft: false
 slug: in-uv-tren-da-simili-pu-cao-cap
-image: /images/services/industrial-contract-printing-workshop-vnpis.jpg
+image: /images/services/industrial-contract-printing-workshop-vnpis.webp
 ---
 > **Tóm Tắt Nhanh (Key Takeaways):** Xưởng gia công in UV trên da thật, da tổng hợp Simili, da PU, bìa sổ tay doanh nghiệp, ví da, hộp đựng rượu và phụ kiện thời trang tại VNPIS ứng dụng dòng mực UV Flexible (mực UV dẻo co giãn 180%) trên hệ thống đầu phun Ricoh Gen6, cho phép in đồng thời lớp lót trắng (White Ink), màu CMYK chuyển sắc và phủ bóng Varnish không rạn nứt khi gập uốn.
 

@@ -25,7 +25,7 @@ publisher_mst: 0318266611
 status: published
 draft: false
 slug: case-study-gia-cong-in-tampon-but-bi-thien-long
-image: /images/services/industrial-contract-printing-workshop-vnpis.jpg
+image: /images/services/industrial-contract-printing-workshop-vnpis.webp
 ---
 > **Tóm Tắt Nhanh (Key Takeaways):** Nghiên cứu điển hình (Case Study) dây chuyền gia công in tampon logo lên thân bút bi nhựa ABS/AS đạt công suất 50.000 sản phẩm/ngày tại Xưởng VNPIS: ứng dụng máy in tampon 4 màu mâm xoay tự động 12 trạm kết hợp cấp phôi Rung (Vibratory Bowl Feeder) và tự động tháo sản phẩm (Auto Unloading), sai số chồng màu < ±0.02mm.
 

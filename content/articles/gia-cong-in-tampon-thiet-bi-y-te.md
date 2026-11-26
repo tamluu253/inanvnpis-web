@@ -23,7 +23,7 @@ publisher_mst: 0318266611
 status: published
 draft: false
 slug: gia-cong-in-tampon-thiet-bi-y-te
-image: /images/services/industrial-contract-printing-workshop-vnpis.jpg
+image: /images/services/industrial-contract-printing-workshop-vnpis.webp
 ---
 > **Tóm Tắt Nhanh (Key Takeaways):** Dịch vụ gia công in tampon thiết bị y tế (ống tiêm xilanh nhựa PP, ống nghiệm máu, vỏ máy đo huyết áp, ống thông catheter và dụng cụ nha khoa) tại Xưởng VNPIS sử dụng dòng mực y tế đạt chứng nhận tương thích sinh học ISO 10993 / USP Class VI, không chứa kim loại nặng, bền vững sau tiệt trùng EtO và tia Gamma.
 

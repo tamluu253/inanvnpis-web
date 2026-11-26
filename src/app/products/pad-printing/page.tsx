@@ -30,7 +30,7 @@ export default function PadPrintingProductsPage() {
         title="Hệ Sinh Thái Máy Móc & Vật Tư In Tampon (Pad Printing)"
         subtitle="Cung ứng trọn gói từ máy in Tampon tự động/bán tự động, mực in Tampon bám dính cao, quả tăm bông Silicone Pad đến dịch vụ khắc bản thép Cliché và in gia công Tampon theo yêu cầu."
         category="Thiết Bị & Vật Tư In Tampon"
-        image="/images/pad-printing-cups.jpg"
+        image="/images/pad-printing-cups.webp"
       />
 
       <section className="py-20 bg-white border-t border-slate-200">

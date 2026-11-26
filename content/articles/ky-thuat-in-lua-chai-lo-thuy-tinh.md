@@ -24,7 +24,7 @@ publisher_mst: 0318266611
 status: published
 draft: false
 slug: ky-thuat-in-lua-chai-lo-thuy-tinh
-image: /images/services/industrial-contract-printing-workshop-vnpis.jpg
+image: /images/services/industrial-contract-printing-workshop-vnpis.webp
 ---
 > **Tóm Tắt Nhanh (Key Takeaways):** Kỹ thuật in lụa 360 độ lên chai lọ thủy tinh, lọ nước hoa và hũ mỹ phẩm cao cấp tại Xưởng VNPIS sử dụng hệ thống máy in lụa tròn CNC định vị quang học (Optical Sensor), khung lưới Polyester Thụy Sĩ 120T–150T căng lực 22 N/cm kết hợp mực in lụa 2 thành phần đóng rắn nhiệt hoặc mực UV LED chuyên dụng cho thủy tinh, cam kết không bong tróc khi ngâm nước đá, cồn 90 độ và tinh dầu.
 

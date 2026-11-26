@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!post) return { title: 'Not Found' };
   
   const canonicalUrl = `https://www.inanvnpis.com/case-studies/${resolvedParams.slug}`;
-  const ogImage = post.metadata.image || '/images/pad-printing-cups.jpg';
+  const ogImage = post.metadata.image || '/images/pad-printing-cups.webp';
 
   return {
     title: post.metadata.title,

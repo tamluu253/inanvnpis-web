@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     siteName: 'Xưởng In Ấn Gia Công VNPIS',
     images: [
       {
-        url: '/images/pad-printing-cups.jpg',
+        url: '/images/pad-printing-cups.webp',
         width: 1200,
         height: 630,
         alt: 'Dịch vụ gia công in tampon đa bề mặt tại xưởng VNPIS',
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     title: 'Gia Công In Tampon (Pad Printing) Đa Bề Mặt Theo Yêu Cầu TP.HCM & Bình Dương',
     description:
       'Xưởng in ấn gia công VNPIS chuyên nhận in tampon gia công trên nhựa ABS, PP, PE, linh kiện điện tử, nắp chai, thiết bị y tế. Test mẫu miễn phí 24h.',
-    images: ['/images/pad-printing-cups.jpg'],
+    images: ['/images/pad-printing-cups.webp'],
   },
 };
 
@@ -222,7 +222,7 @@ export default function InTamponPage() {
         {/* Illustrative Image */}
         <div className="mb-16 rounded-3xl overflow-hidden shadow-lg border border-slate-200 max-w-4xl mx-auto">
           <img
-            src="/images/pad-printing-cups.jpg"
+            src="/images/pad-printing-cups.webp"
             alt="Dịch vụ gia công in tampon ly nhựa tô chén dĩa linh kiện nhựa tại xưởng VNPIS"
             className="w-full h-auto object-cover"
           />
@@ -398,7 +398,7 @@ export default function InTamponPage() {
                   controls
                   preload="metadata"
                   className="w-full aspect-video object-cover"
-                  poster="/images/pad-printing-cups.jpg"
+                  poster="/images/pad-printing-cups.webp"
                 >
                   <source src="/media/machines/hj-4color.mp4" type="video/mp4" />
                   Trình duyệt của bạn không hỗ trợ phát video.

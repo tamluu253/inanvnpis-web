@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/images/pad-printing-cups.jpg',
+        url: '/images/pad-printing-cups.webp',
         width: 1200,
         height: 630,
         alt: 'Xưởng In Ấn Gia Công VNPIS TP.HCM',
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Xưởng In Ấn Gia Công VNPIS TP.HCM — In Tampon, In Lụa, Bao Bì & Sau In',
     description: 'Chuyên gia công in ấn trọn gói: In Tampon, In Lụa, In Bao Bì Hộp Giấy, Túi Giấy, Tem Nhãn Decal, Gia Công Sau In & In KTS QR Code tại TP.HCM. Hotline: 0901 836 344.',
-    images: ['/images/pad-printing-cups.jpg'],
+    images: ['/images/pad-printing-cups.webp'],
   },
   robots: {
     index: true,
