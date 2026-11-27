@@ -42,7 +42,7 @@ In tampon sử dụng một cục cao su silicone mềm để lấy mực từ b
 - **Điểm mạnh**: Tính linh hoạt vô đối. Cục silicone có thể ép sát vào mọi ngóc ngách, in hoàn hảo trên vỏ bút bi, mặt trong của bát sứ, vỏ bóng đèn, bóng golf hay phím bấm bàn phím máy tính. Hình ảnh nhỏ đến từng milimet vẫn cực kỳ sắc nét.
 - **Điểm yếu**: Lớp mực in tampon mỏng hơn in lụa, độ che phủ (Opacity) sẽ kém hơn khi in màu sáng lên nền vật liệu tối màu. Khổ in bị giới hạn bởi kích thước cốc mực.
 
-**Tóm lại**: Nếu bạn muốn in khổ lớn lên áo thun, thùng carton, tấm kính phẳng $\rightarrow$ **Chọn In Lụa**. Nếu bạn muốn in logo nhỏ lẻ lên thiết bị điện tử, ly chén cong lõm, đồ chơi $\rightarrow$ **Chọn In Tampon**.
+**Tóm lại**: Nếu bạn muốn in khổ lớn lên áo thun, thùng carton, tấm kính phẳng → **Chọn In Lụa**. Nếu bạn muốn in logo nhỏ lẻ lên thiết bị điện tử, ly chén cong lõm, đồ chơi → **Chọn In Tampon**.
 
 ---
 **💡 VNPIS - TỔNG KHO MÁY IN TAMPON CÔNG NGHIỆP TẠI VIỆT NAM**

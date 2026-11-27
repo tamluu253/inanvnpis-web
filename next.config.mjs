@@ -397,7 +397,7 @@ const nextConfig = {
       },
       {
         source: '/muc-in-cij-cho-day-cap-dien',
-        destination: '/blog/muc-in-cij-cho-day-cap-dien',
+        destination: '/muc-in-cij',
         permanent: true,
       },
       {
@@ -412,12 +412,12 @@ const nextConfig = {
       },
       {
         source: '/rfid',
-        destination: '/products/rfid-warehouse-sme',
+        destination: '/products/consumables',
         permanent: true,
       },
       {
         source: '/ung-dung-chip-rfid',
-        destination: '/products/rfid-warehouse-sme',
+        destination: '/products/consumables',
         permanent: true,
       },
     ];

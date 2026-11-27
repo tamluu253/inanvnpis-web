@@ -35,6 +35,7 @@ export default function Footer() {
               <li><Link href="/in-tampon" className="hover:text-cyan-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2 text-cyan-500" /> Gia Công In Tampon (Ly Nhựa, Tô Chén, Linh Kiện)</Link></li>
               <li><Link href="/in-lua" className="hover:text-cyan-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2 text-cyan-500" /> Gia Công In Lụa (Túi Giấy, Hộp Giấy, Chai Lọ Tròn)</Link></li>
               <li><Link href="/in-ky-thuat-so" className="hover:text-cyan-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2 text-cyan-500" /> Gia Công In KTS, Tem Nhãn &amp; QR Code Biến Đổi</Link></li>
+              <li><Link href="/indochina-fdi-printing" className="hover:text-cyan-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2 text-cyan-500" /> FDI Contract Printing (Vietnam • Cambodia • Laos)</Link></li>
               <li><Link href="/services" className="hover:text-cyan-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2 text-cyan-500" /> Dịch Vụ Pha Màu Pantone, Sửa Máy &amp; Cho Thuê Máy In</Link></li>
             </ul>
           </div>

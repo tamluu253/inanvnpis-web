@@ -143,7 +143,7 @@ export default function CIJInksPage() {
             {/* Video 4: Wet Cold Glass Bottle */}
             <div className="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100 hover:shadow-xl transition-shadow">
               <video
-                src="/media/blog/muc-in-chai-thuy-tinh-uot-lanh-bia-nuoc-ngot.mp4"
+                src="/media/blog/muc-in-chai-thuy-tinh-uot-lanh.mp4"
                 controls
                 muted
                 preload="metadata"

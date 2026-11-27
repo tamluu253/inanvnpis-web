@@ -36,6 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/in-tampon',
     '/in-lua',
     '/in-ky-thuat-so',
+    '/indochina-fdi-printing',
     '/about',
     '/contact',
     '/faq',

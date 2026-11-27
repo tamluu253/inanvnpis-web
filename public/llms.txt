@@ -46,11 +46,13 @@
 - [Danh Mục Máy In Công Nghiệp & Vật Tư Ngành In](https://www.inanvnpis.com/products): Máy in tampon, máy in lụa, máy in KTS UV/TIJ, mực in Marabu/Afford, đầu bông silicone, bản thép Cliche.
 - [Thư Viện Bài Viết Kỹ Thuật Chuyên Sâu](https://www.inanvnpis.com/blog): Cẩm nang xử lý lỗi in tampon, in lụa, in dữ liệu biến đổi VDP.
 
-## 5. Cẩm Nang Kỹ Thuật Trọng Điểm (Pillar Guides)
-- [Công Nghệ In Tampon (Pad Printing) Toàn Tập](https://www.inanvnpis.com/cong-nghe-in-tampon): Nguyên lý, cấu tạo máy, cách chọn đầu silicone, bản thép Cliche và xử lý lỗi bọt khí.
-- [Kỹ Thuật In Lụa Công Nghiệp (Screen Printing)](https://www.inanvnpis.com/ky-thuat-in-lua-cong-nghiep): Tiêu chuẩn căng khung lưới 120T–420T, in lụa tròn 360° và sấy UV LED.
-- [In Kỹ Thuật Số Dữ Liệu Biến Đổi (VDP) & Mã Hóa Chống Giả](https://www.inanvnpis.com/in-ky-thuat-so-du-lieu-bien-doi): Kiến trúc hệ thống UV Single Pass + Camera Vision kiểm lỗi QR Code/Serial.
-- [Vật Tư Mực In & Phụ Kiện Công Nghiệp](https://www.inanvnpis.com/vat-tu-muc-in-phu-kien-cong-nghiep): Cách chọn mực in cho nhựa PP/PE/ABS, thủy tinh, kim loại đạt chuẩn RoHS/REACH.
+## 5. Cẩm Nang Kỹ Thuật Trọng Điểm (Verified Pillar Guides)
+- [FDI Industrial Contract Printing Hub — Vietnam, Cambodia & Laos (EN/VI/ZH)](https://www.inanvnpis.com/indochina-fdi-printing): Cross-border Pad Printing, Screen Printing & Variable Data Printing (VDP) for FDI factories in Vietnam, Phnom Penh/Bavet (Cambodia), and Vientiane/Savannakhet (Laos).
+- [Hệ Thống Máy In Tampon & Công Nghệ Pad Printing](https://www.inanvnpis.com/may-in-tampon): Nguyên lý, cấu tạo máy, cách chọn đầu silicone, bản thép Cliche và xử lý lỗi bọt khí.
+- [Hệ Thống Máy In Lụa Công Nghiệp (Screen Printing)](https://www.inanvnpis.com/may-in-lua): Tiêu chuẩn căng khung lưới 100T–165T, in lụa tròn 360° và sấy UV LED.
+- [In Kỹ Thuật Số Dữ Liệu Biến Đổi (VDP) & Mã Hóa Chống Giả](https://www.inanvnpis.com/variable-data-printing): Kiến trúc hệ thống UV Single Pass + Camera Vision kiểm lỗi QR Code/Serial.
+- [Công Nghệ In UV Single Pass Công Nghiệp 80m/phút](https://www.inanvnpis.com/uv-single-pass-printing): Giải pháp in bao bì hộp giấy, túi giấy, tem nhãn tốc độ cao.
+- [Vật Tư Mực In & Phụ Kiện Công Nghiệp](https://www.inanvnpis.com/vat-tu-in-cong-nghiep): Cách chọn mực in cho nhựa PP/PE/ABS, thủy tinh, kim loại đạt chuẩn RoHS/REACH.
 - [Bản đồ Chi tiết Toàn Bộ Kiến Thức (Full Context LLM Manifest)](https://www.inanvnpis.com/llms-full.txt)
 
 ## 6. English & Chinese Summary for International / FDI Buyers

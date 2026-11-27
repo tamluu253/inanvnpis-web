@@ -517,6 +517,16 @@ export default function Home() {
               </div>
             </div>
           </div>
+
+          <div className="mt-10 text-center">
+            <Link
+              href="/indochina-fdi-printing"
+              className="inline-flex items-center gap-2 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-extrabold px-6 py-3.5 rounded-xl transition-colors text-sm shadow-lg"
+            >
+              Xem Hồ Sơ Năng Lực FDI Việt Nam • Campuchia • Lào (EN / VI / 中文)
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
         </div>
       </section>
 
