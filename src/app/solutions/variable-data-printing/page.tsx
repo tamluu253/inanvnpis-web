@@ -116,14 +116,14 @@ export default function VariableDataPrintingPage() {
             <div className="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-green-500 transition-colors">
               <h3 className="text-2xl font-bold text-white mb-4">TIJ (In Phun Nhiệt)</h3>
               <p className="text-slate-300 mb-6">Độ phân giải 600 DPI, nét in cực đẹp. Phù hợp in mã QR kích thước nhỏ trên bao bì dược phẩm, thùng carton, hộp giấy.</p>
-              <Link href="/products/tij-inks" className="text-green-400 hover:text-green-300 font-semibold inline-flex items-center">
+              <Link href="/products/tij-ink" className="text-green-400 hover:text-green-300 font-semibold inline-flex items-center">
                 Mực In TIJ <ArrowRight className="w-4 h-4 ml-1" />
               </Link>
             </div>
             <div className="p-8 bg-slate-800 rounded-2xl border border-slate-700 hover:border-red-500 transition-colors">
               <h3 className="text-2xl font-bold text-white mb-4">CIJ (In Phun Liên Tục)</h3>
               <p className="text-slate-300 mb-6">Dung môi và mực tương thích tiết kiệm 40% cho dây chuyền in liên tục tốc độ cao trên mặt cong, chai lọ.</p>
-              <Link href="/products/cij-inks" className="text-red-400 hover:text-red-300 font-semibold inline-flex items-center">
+              <Link href="/products/cij-ink" className="text-red-400 hover:text-red-300 font-semibold inline-flex items-center">
                 Mực In CIJ <ArrowRight className="w-4 h-4 ml-1" />
               </Link>
             </div>

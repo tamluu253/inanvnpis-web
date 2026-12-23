@@ -1,103 +1,117 @@
-export const dynamicParams = true;
 import React from 'react';
 import Link from 'next/link';
-import { ArrowRight, Cog, Layers, QrCode, Zap, Cpu } from 'lucide-react';
-import LandingPage from '@/components/templates/LandingPage';
+import { ArrowRight, Printer, Layers, Zap, QrCode, Cpu, Package } from 'lucide-react';
 
 export const metadata = {
-  title: 'Giải Pháp In Ấn Gia Công Công Nghiệp & Tự Động Hóa Dây Chuyền B2B',
-  description:
-    'Tổng hợp các giải pháp in công nghiệp toàn diện từ VNPIS: giải pháp In Tampon, In Lụa tự động, In Kỹ Thuật Số UV Single Pass, In Date Code CIJ/TIJ và In Dữ Liệu Biến Đổi VDP.',
-  keywords: [
-    'giải pháp in công nghiệp',
-    'in ấn gia công',
-    'xưởng in ấn gia công VNPIS',
-    'giải pháp in tampon in lụa in uv',
-    'tự động hóa dây chuyền in',
-  ],
   alternates: {
-    canonical: '/solutions',
+    canonical: 'https://www.inanvnpis.com/solutions',
   },
+  title: 'Giải Pháp In Ấn Gia Công & Công Nghệ In Công Nghiệp | INANVNPIS.COM',
+  description:
+    'Khám phá các giải pháp in ấn gia công chuyên sâu tại INANVNPIS: In Tampon (Pad Printing), In Lụa bao bì & chai lọ, In UV Single Pass, In Dữ Liệu Biến Đổi QR Code và In Date CIJ/TIJ.',
 };
 
+const solutionsList = [
+  {
+    title: 'Giải Pháp In Tampon (Pad Printing)',
+    desc: 'In sắc nét trên bề mặt cong, lồi lõm, đa chất liệu: ly nhựa, tô chén, nắp chai, linh kiện điện tử, thiết bị y tế và mác cổ áo Tagless.',
+    href: '/solutions/pad-printing',
+    extraHref: '/in-tampon',
+    extraLabel: 'Gia công In Tampon',
+    icon: Printer,
+  },
+  {
+    title: 'Giải Pháp In Lụa Bao Bì & Chai Lọ (Screen Printing)',
+    desc: 'In lụa phẳng và in lụa tròn 360 độ cho hộp giấy, túi giấy, chai lọ thủy tinh mỹ phẩm, thùng sơn và mạch điện tử PCB.',
+    href: '/solutions/screen-printing',
+    extraHref: '/in-lua',
+    extraLabel: 'Gia công In Lụa',
+    icon: Layers,
+  },
+  {
+    title: 'Giải Pháp In UV Single Pass Bao Bì',
+    desc: 'In phun UV tốc độ cao 1 lượt cho thùng carton, túi màng mềm, ly giấy và thẻ nhựa với chất lượng ảnh sắc nét.',
+    href: '/solutions/uv-single-pass-printing',
+    extraHref: '/products/uv-printers',
+    extraLabel: 'Xem máy in UV',
+    icon: Zap,
+  },
+  {
+    title: 'Giải Pháp In Dữ Liệu Biến Đổi & QR Code',
+    desc: 'In mã QR chống giả, mã định danh duy nhất, barcode 2D và tích hợp camera kiểm phẩm online loại bỏ mã lỗi 100%.',
+    href: '/solutions/variable-data-printing',
+    extraHref: '/in-ky-thuat-so',
+    extraLabel: 'Gia công In KTS',
+    icon: QrCode,
+  },
+  {
+    title: 'Giải Pháp In Date & Mã Hóa Công Nghiệp (CIJ / TIJ)',
+    desc: 'Mực in phun date code, số lô, hạn sử dụng bám dính siêu cường trên nhựa PP/PE, kim loại, kính ướt lạnh và vỏ trứng.',
+    href: '/solutions/industrial-coding',
+    extraHref: '/products/cij-ink',
+    extraLabel: 'Xem Mực CIJ',
+    icon: Cpu,
+  },
+  {
+    title: 'Siêu Thị Vật Tư & Mực In Công Nghiệp',
+    desc: 'Đầy đủ cục silicon in tampon, bản thép cliché, cốc mực kín, khung lụa, dao gạt PU và mực in bám dính nhựa khó đạt chuẩn RoHS.',
+    href: '/products/consumables',
+    extraHref: '/products/special-inks',
+    extraLabel: 'Xem Mực Đặc Biệt',
+    icon: Package,
+  },
+];
+
 export default function SolutionsHubPage() {
-  const solutionsList = [
-    {
-      href: '/solutions/pad-printing',
-      title: 'Giải Pháp In Tampon (Pad Printing) Toàn Diện',
-      desc: 'Chìa khóa trao tay từ máy in Tampon tự động, mực in đạt chuẩn RoHS, quả tăm bông Silicone, bản khắc thép đến dịch vụ in gia công.',
-      icon: Cog,
-    },
-    {
-      href: '/solutions/screen-printing',
-      title: 'Giải Pháp In Lụa Công Nghiệp (Screen Printing)',
-      desc: 'Hệ thống máy in lụa phẳng/tròn tự động, mực in lụa UV/Solvent bám dính cao trên chai lọ mỹ phẩm, thủy tinh, nhựa, kim loại.',
-      icon: Layers,
-    },
-    {
-      href: '/solutions/uv-single-pass-printing',
-      title: 'Giải Pháp In Kỹ Thuật Số UV Single Pass 80m/Phút',
-      desc: 'In 1 lượt chạy tốc độ cao không qua chế bản cho bao bì thùng carton, vỏ hộp, thẻ nhựa và nắp chai trên dây chuyền tự động.',
-      icon: Zap,
-    },
-    {
-      href: '/solutions/variable-data-printing',
-      title: 'Giải Pháp In Dữ Liệu Biến Đổi (VDP & QR Code)',
-      desc: 'In mã QR định danh, Barcode GS1, Serial Number chống giả và truy xuất nguồn gốc tích hợp Camera Vision kiểm soát 100%.',
-      icon: QrCode,
-    },
-    {
-      href: '/solutions/industrial-coding',
-      title: 'Giải Pháp In Phun Date Code & Ký Mã Hiệu (CIJ / TIJ)',
-      desc: 'In ngày sản xuất, hạn sử dụng, số lô tốc độ cao và tiết kiệm đến 40% chi phí vận hành với hệ mực tương thích VNPIS.',
-      icon: Cpu,
-    },
-  ];
-
   return (
-    <>
-      <LandingPage
-        title="Hệ Sinh Thái Giải Pháp In Công Nghiệp & Gia Công B2B"
-        subtitle="Thiết kế và triển khai các giải pháp in ấn công nghiệp may đo riêng theo từng chất liệu phôi và tốc độ dây chuyền sản xuất của nhà máy bạn."
-        category="Giải Pháp Cốt Lõi VNPIS"
-      />
-
-      <section className="py-20 bg-white border-t border-slate-200">
-        <div className="container mx-auto px-4 max-w-6xl">
-          <div className="text-center mb-14 max-w-3xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-4">
-              5 Trụ Cột Giải Pháp Công Nghệ Tại VNPIS
-            </h2>
-            <p className="text-slate-600">
-              Lựa chọn công nghệ tối ưu nhất cho bài toán bám dính, năng suất và chi phí của doanh nghiệp.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {solutionsList.map((sol, idx) => {
-              const IconComp = sol.icon;
-              return (
-                <Link
-                  key={idx}
-                  href={sol.href}
-                  className="p-8 rounded-2xl bg-slate-50 border border-slate-200 hover:border-blue-600 hover:shadow-xl transition-all group flex flex-col"
-                >
-                  <IconComp className="w-10 h-10 text-blue-600 mb-4" />
-                  <h3 className="text-xl font-bold text-slate-900 mb-3 group-hover:text-blue-600">
-                    {sol.title}
-                  </h3>
-                  <p className="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
-                    {sol.desc}
-                  </p>
-                  <span className="inline-flex items-center text-sm font-bold text-blue-600">
-                    Khám phá giải pháp <ArrowRight className="w-4 h-4 ml-1" />
-                  </span>
-                </Link>
-              );
-            })}
-          </div>
+    <main className="min-h-screen bg-slate-50 font-sans pt-24 pb-20">
+      <section className="bg-slate-900 text-white py-20 mb-14">
+        <div className="container mx-auto px-4 max-w-5xl text-center">
+          <span className="inline-block px-4 py-1.5 rounded-full bg-cyan-500/20 text-cyan-300 text-xs font-bold uppercase tracking-wider border border-cyan-500/30 mb-5">
+            INANVNPIS Industrial Solutions
+          </span>
+          <h1 className="text-4xl md:text-5xl font-black tracking-tight mb-5">
+            Giải Pháp Công Nghệ In Ấn Gia Công Toàn Diện
+          </h1>
+          <p className="text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
+            Lựa chọn đúng công nghệ in cho từng bề mặt vật liệu giúp tối ưu đơn giá gia công, đảm bảo độ bám dính chuẩn xuất khẩu và tiến độ dây chuyền.
+          </p>
         </div>
       </section>
-    </>
+
+      <section className="container mx-auto px-4 max-w-6xl">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-7 mb-16">
+          {solutionsList.map((sol) => {
+            const Icon = sol.icon;
+            return (
+              <div
+                key={sol.href}
+                className="bg-white rounded-3xl border border-slate-200 p-7 shadow-sm hover:shadow-xl hover:border-cyan-300 transition-all flex flex-col"
+              >
+                <div className="w-12 h-12 rounded-2xl bg-cyan-50 text-cyan-700 flex items-center justify-center mb-5">
+                  <Icon className="w-6 h-6" />
+                </div>
+                <h2 className="text-xl font-extrabold text-slate-900 mb-3">
+                  <Link href={sol.href} className="hover:text-cyan-700 transition-colors">
+                    {sol.title}
+                  </Link>
+                </h2>
+                <p className="text-sm text-slate-600 leading-relaxed mb-6 flex-grow">
+                  {sol.desc}
+                </p>
+                <div className="flex items-center justify-between pt-4 border-t border-slate-100 mt-auto">
+                  <Link href={sol.href} className="inline-flex items-center text-cyan-700 font-bold text-sm hover:text-cyan-800">
+                    Chi tiết giải pháp <ArrowRight className="w-4 h-4 ml-1" />
+                  </Link>
+                  <Link href={sol.extraHref} className="text-xs font-semibold text-slate-500 hover:text-cyan-700">
+                    {sol.extraLabel}
+                  </Link>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+    </main>
   );
 }

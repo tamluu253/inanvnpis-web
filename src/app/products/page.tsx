@@ -69,7 +69,7 @@ const productCategories = [
   {
     title: 'Máy Khắc Laser Công Nghiệp',
     description: 'Khắc laser Fiber, CO2, UV tốc độ cao, vĩnh viễn trên kim loại, nhựa chống giả và truy xuất nguồn gốc sản phẩm.',
-    href: '/products/laser-printers',
+    href: '/solutions/industrial-coding',
     icon: <Zap className="w-10 h-10 text-yellow-500" />
   }
 ];

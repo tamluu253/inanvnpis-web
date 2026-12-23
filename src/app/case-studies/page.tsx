@@ -1,107 +1,83 @@
-export const dynamicParams = true;
 import React from 'react';
 import Link from 'next/link';
-import { ArrowRight, CheckCircle2, FileText } from 'lucide-react';
-import LandingPage from '@/components/templates/LandingPage';
+import { ArrowRight, CheckCircle2, Factory, Award } from 'lucide-react';
+import { getAllDocumentsMeta } from '@/lib/mdx';
 
 export const metadata = {
-  title: 'Dự Án Thực Tế & Case Studies In Ấn Công Nghiệp B2B',
-  description:
-    'Tổng hợp các dự án triển khai thực tế của VNPIS: giải pháp in lụa PCB điện tử, in mã QR biến đổi ngành dược phẩm, in date chai thủy tinh ướt lạnh F&B và in gia công nhựa.',
-  keywords: [
-    'dự án in công nghiệp VNPIS',
-    'case studies in ấn gia công',
-    'in lụa pcb điện tử',
-    'in qr code dược phẩm',
-    'in chai thủy tinh ướt lạnh',
-    'xưởng in ấn gia công VNPIS',
-  ],
   alternates: {
-    canonical: '/case-studies',
+    canonical: 'https://www.inanvnpis.com/case-studies',
   },
+  title: 'Case Studies & Dự Án In Ấn Gia Công Thực Tế | INANVNPIS.COM',
+  description:
+    'Hồ sơ dự án & Case Studies thực tế tại xưởng in gia công VNPIS: gia công in lụa PCB, in QR Code dược phẩm chống giả, in tampon nhựa kỹ thuật và in kính ướt lạnh.',
 };
 
 export default function CaseStudiesPage() {
-  const caseStudies = [
-    {
-      href: '/case-studies/dien-tu-in-lua-pcb',
-      category: 'Ngành Điện Tử & Bán Dẫn',
-      title: 'Tự Động Hóa Dây Chuyền In Lụa Mạch Điện Tử (PCB) & Mặt Kính Cảm Ứng',
-      summary:
-        'Giải quyết triệt để lỗi lệch tâm chồng màu và nâng độ chính xác định vị CCD lên ±0.02mm cho nhà máy sản xuất linh kiện điện tử FDI.',
-      result: 'Giảm 85% tỷ lệ phế phẩm, tăng 40% năng suất ca máy',
-    },
-    {
-      href: '/case-studies/duoc-pham-qr-code',
-      category: 'Ngành Dược Phẩm & Thiết Bị Y Tế',
-      title: 'Giải Pháp In Mã QR Code Biến Đổi (VDP) Truy Xuất Nguồn Gốc Dược Phẩm Chuẩn GS1',
-      summary:
-        'Tích hợp hệ thống in phun nhiệt TIJ 600 DPI kết hợp Camera Vision kiểm tra 100% mã QR trên hộp thuốc tốc độ 120 sản phẩm/phút.',
-      result: 'Tỷ lệ đọc mã đạt chuẩn Grade A 99.98%, kháng cồn y tế 90°',
-    },
-    {
-      href: '/case-studies/fnb-wet-glass',
-      category: 'Ngành Đồ Uống & Thực Phẩm (F&B)',
-      title: 'In Date Code Bám Dính Tuyệt Đối Trên Chai Thủy Tinh Ướt Lạnh Dây Chuyền Bia & Nước Ngọt',
-      summary:
-        'Ứng dụng mực in phun CIJ chuyên dụng kháng ngưng tụ hơi nước, bám chặt ngay tức thì trên vỏ chai thủy tinh lạnh ướt và chịu thanh trùng.',
-      result: 'Tiết kiệm 35% chi phí mực & dung môi so với mực hãng',
-    },
-  ];
+  const caseStudies = getAllDocumentsMeta('case-studies');
 
   return (
-    <>
-      <LandingPage
-        title="Dự Án Thực Tế & Hồ Sơ Năng Lực (Case Studies)"
-        subtitle="Minh chứng năng lực kỹ thuật của VNPIS qua các dự án thực chiến tại hàng trăm nhà máy FDI và doanh nghiệp sản xuất bao bì, dược phẩm, F&B, điện tử trên toàn quốc."
-        category="Hồ Sơ Năng Lực B2B"
-      />
+    <main className="min-h-screen bg-slate-50 font-sans pt-24 pb-20">
+      <section className="bg-slate-900 text-white py-20 mb-14">
+        <div className="container mx-auto px-4 max-w-5xl text-center">
+          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-500/20 text-cyan-300 text-xs font-bold uppercase tracking-wider border border-cyan-500/30 mb-5">
+            <Award className="w-4 h-4" /> Hồ Sơ Dự Án Thực Chiến Xưởng In VNPIS
+          </span>
+          <h1 className="text-4xl md:text-5xl font-black tracking-tight mb-5">
+            Case Studies Gia Công In Ấn Công Nghiệp
+          </h1>
+          <p className="text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
+            Tổng hợp các ca gia công in ấn thực tế cho doanh nghiệp sản xuất &amp; FDI tại TP.HCM, Bình Dương, Đồng Nai: đảm bảo pass test 3M, kháng cồn và tiến độ giao hàng gấp.
+          </p>
+        </div>
+      </section>
 
-      <section className="py-20 bg-white border-t border-slate-200">
-        <div className="container mx-auto px-4 max-w-6xl">
-          <div className="text-center mb-14 max-w-3xl mx-auto">
-            <span className="inline-block text-orange-600 font-bold text-sm uppercase tracking-wider mb-2">
-              Dự Án Tiêu Biểu
-            </span>
-            <h2 className="text-3xl font-bold text-slate-900 mb-4">
-              Nghiên Cứu Tình Huống Thực Tế Tại Nhà Máy Khách Hàng
-            </h2>
-            <p className="text-slate-600">
-              Khám phá cách đội ngũ kỹ sư VNPIS phân tích nguyên nhân gốc rễ, thử nghiệm tại phòng Lab và triển khai giải pháp in công nghiệp tối ưu chi phí.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            {caseStudies.map((cs, index) => (
-              <Link
-                key={index}
-                href={cs.href}
-                className="flex flex-col bg-slate-50 rounded-2xl border border-slate-200 p-8 hover:border-orange-500 hover:shadow-xl transition-all group"
-              >
-                <div className="flex items-center justify-between mb-4">
-                  <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-blue-100 text-blue-700">
-                    {cs.category}
-                  </span>
-                  <FileText className="w-5 h-5 text-slate-400 group-hover:text-orange-500 transition-colors" />
-                </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-3 group-hover:text-orange-600 transition-colors">
-                  {cs.title}
-                </h3>
-                <p className="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
-                  {cs.summary}
-                </p>
-                <div className="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold flex items-center gap-2 mb-6">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+      <section className="container mx-auto px-4 max-w-6xl">
+        <div className="grid md:grid-cols-3 gap-8 mb-16">
+          {caseStudies.map((cs: any) => (
+            <Link
+              key={cs.slug}
+              href={`/case-studies/${cs.slug}`}
+              className="group bg-white rounded-3xl border border-slate-200 p-8 shadow-sm hover:shadow-xl hover:border-cyan-300 transition-all flex flex-col"
+            >
+              <div className="inline-flex items-center gap-2 text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full w-fit mb-4">
+                <Factory className="w-3.5 h-3.5" /> {cs.industry || cs.category || 'Dự án gia công'}
+              </div>
+              <h2 className="text-xl font-extrabold text-slate-900 group-hover:text-cyan-700 transition-colors mb-3 leading-snug">
+                {cs.title}
+              </h2>
+              <p className="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
+                {cs.description}
+              </p>
+              {cs.result && (
+                <div className="flex items-start gap-2 text-xs font-semibold text-slate-700 bg-slate-50 p-3 rounded-xl border border-slate-100 mb-5">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>{cs.result}</span>
                 </div>
-                <span className="inline-flex items-center font-bold text-sm text-orange-600">
-                  Xem chi tiết dự án <ArrowRight className="w-4 h-4 ml-1.5" />
-                </span>
-              </Link>
-            ))}
+              )}
+              <div className="inline-flex items-center text-cyan-700 font-bold text-sm mt-auto">
+                Xem chi tiết Case Study <ArrowRight className="w-4 h-4 ml-1.5 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </Link>
+          ))}
+        </div>
+
+        <div className="bg-cyan-700 rounded-3xl p-10 text-center text-white">
+          <h2 className="text-2xl md:text-3xl font-extrabold mb-3">
+            Gửi Mẫu Sản Phẩm Để Xưởng In Test Miễn Phí Trong 24h
+          </h2>
+          <p className="text-cyan-100 max-w-2xl mx-auto mb-6">
+            Xưởng in VNPIS hỗ trợ in mẫu thử (sample test) miễn phí, kiểm tra độ bám dính băng keo 3M và báo giá gia công trực tiếp không qua trung gian.
+          </p>
+          <div className="flex flex-wrap justify-center gap-4">
+            <Link href="/contact" className="px-7 py-3.5 bg-white text-cyan-800 font-bold rounded-xl hover:bg-slate-100 transition-colors">
+              Đặt Lịch Test Mẫu Miễn Phí
+            </Link>
+            <Link href="/du-an" className="px-7 py-3.5 bg-cyan-800 text-white font-bold rounded-xl border border-cyan-400/40 hover:bg-cyan-900 transition-colors">
+              Xem Thư Viện Dự Án Xưởng In
+            </Link>
           </div>
         </div>
       </section>
-    </>
+    </main>
   );
 }

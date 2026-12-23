@@ -31,7 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
-  // 4. Core Services & Static Landing Pages
+  // 4. Real Indexable Core Services, Solutions & Static Pages (Zero stubs/redirects)
   const coreServices = [
     '/in-tampon',
     '/in-lua',
@@ -45,28 +45,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/du-an',
     '/videos',
     '/services',
-    '/services/industrial-printing',
-    '/services/pad-printing-service',
     '/services/screen-printing-service',
-    '/services/uv-printing-service',
-    '/services/qr-printing',
-    '/services/qr-printing-service',
-    '/services/variable-data-printing',
-    '/services/variable-data-service',
     '/services/color-management',
     '/services/machine-rental',
     '/services/machine-repair',
-    '/services/consulting',
     '/solutions',
     '/solutions/pad-printing',
     '/solutions/screen-printing',
     '/solutions/industrial-coding',
     '/solutions/uv-single-pass-printing',
     '/solutions/variable-data-printing',
-    '/resources',
-    '/resources/download',
-    '/resources/msds',
-    '/resources/software',
     '/case-studies',
     '/privacy-policy',
     '/terms-of-service',
@@ -79,17 +67,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9,
   }));
 
-  // 5. Real Indexable Product Categories & Product Pages
+  // 5. Real Indexable Product Categories & Product Pages (Zero thin stubs)
   const productPaths = [
     '/products',
     '/products/consumables',
-    '/products/pad-printing',
-    '/products/pad-printing/machines',
-    '/products/pad-printing/inks',
-    '/products/pad-printing/pads',
-    '/products/pad-printing/plates',
-    '/products/pad-screen-machines',
-    '/products/pad-screen-supplies',
     '/products/pad-printers',
     '/products/pad-printers/hj',
     '/products/pad-printers/sj',
@@ -100,27 +81,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/products/hot-stamping',
     '/products/hot-stamping/sj',
     '/products/uv-printers',
-    '/products/uv-printers/ct11',
-    '/products/uv-printers/ct21',
     '/products/cij-ink',
-    '/products/cij-inks',
-    '/products/cij-inks/domino',
-    '/products/cij-inks/hitachi',
-    '/products/cij-inks/videojet',
     '/products/tij-ink',
-    '/products/tij-inks',
     '/products/industrial-ink',
     '/products/special-inks',
     '/products/printheads',
-    '/products/printheads/ricoh-gen5',
-    '/products/printheads/ricoh-gen6',
-    '/products/printheads/epson-i3200',
-    '/products/printheads/kodak-s5',
-    '/products/printheads/kodak-s10',
-    '/products/ricoh-printheads',
-    '/products/epson-printheads',
-    '/products/laser-printers',
-    '/products/barcode-readers',
   ];
 
   const productEntries: MetadataRoute.Sitemap = productPaths.map((path) => ({
@@ -130,7 +95,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
-  return [
+  const allEntries: MetadataRoute.Sitemap = [
     {
       url: `${DOMAIN}`,
       lastModified: new Date(),
@@ -149,4 +114,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...productEntries,
     ...blogEntries,
   ];
+
+  const seen = new Set<string>();
+  return allEntries.filter((entry) => {
+    if (seen.has(entry.url)) return false;
+    seen.add(entry.url);
+    return true;
+  });
 }

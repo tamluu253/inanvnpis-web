@@ -132,7 +132,7 @@ export default function PadPrintingPage() {
           <p className="text-lg text-slate-700 mb-10 leading-relaxed">
             Nếu bạn không muốn đầu tư máy móc và nhân sự, VNPIS nhận gia công in Pad Printing số lượng lớn cho các nhà máy sản xuất (Nhựa, y tế, điện tử, đồ chơi...). Cam kết chất lượng đồng đều và tiến độ giao hàng nhanh nhất.
           </p>
-          <Link href="/services/pad-printing-service" className="inline-flex items-center text-orange-600 font-bold hover:text-orange-700 text-lg">
+          <Link href="/dich-vu-in-gia-cong" className="inline-flex items-center text-orange-600 font-bold hover:text-orange-700 text-lg">
             Tìm hiểu chi tiết dịch vụ gia công <ArrowRight className="ml-2 w-5 h-5" />
           </Link>
         </div>
