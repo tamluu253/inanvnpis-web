@@ -593,6 +593,50 @@ export default function InTamponPage() {
           </div>
         </section>
 
+        {/* 9. ECOSYSTEM CROSS-LINK TO VNPIS.COM PAD PRINTING HUB */}
+        <section className="bg-slate-900 text-white p-8 md:p-10 rounded-3xl shadow-lg border border-slate-800 mb-12">
+          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div className="max-w-2xl">
+              <span className="inline-block text-xs font-extrabold uppercase tracking-wider text-orange-400 bg-orange-500/15 border border-orange-500/30 px-3 py-1 rounded-full mb-3">
+                Hệ Sinh Thái Thiết Bị &amp; Vật Tư VNPIS
+              </span>
+              <h2 className="text-xl md:text-2xl font-extrabold text-white mb-2">
+                Doanh Nghiệp Muốn Tự Đầu Tư Dây Chuyền Pad Printing Tại Nhà Máy?
+              </h2>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                Ngoài dịch vụ gia công trực tiếp tại <strong className="text-white">INANVNPIS.COM</strong>, hệ thống tổng kho{' '}
+                <a
+                  href="https://vnpis.com/solutions/pad-printing"
+                  target="_blank"
+                  rel="noopener"
+                  className="text-orange-400 hover:text-orange-300 underline font-bold"
+                >
+                  Giải Pháp Pad Printing Toàn Diện VNPIS.COM
+                </a>{' '}
+                cung cấp trọn bộ máy in Pad 1–8 màu SJ/HJ/MC, mực in chuẩn RoHS/ZDHC, đầu Silicone Pad, dịch vụ khắc bản thép Cliché và chuyển giao công nghệ tận xưởng.
+              </p>
+            </div>
+            <div className="flex flex-col sm:flex-row gap-3 shrink-0">
+              <a
+                href="https://vnpis.com/solutions/pad-printing"
+                target="_blank"
+                rel="noopener"
+                className="inline-flex items-center justify-center px-6 py-3.5 bg-orange-500 hover:bg-orange-400 text-slate-950 font-extrabold rounded-xl text-sm transition-colors"
+              >
+                Xem Giải Pháp Pad Printing <ArrowRight className="w-4 h-4 ml-2" />
+              </a>
+              <a
+                href="https://vnpis.com/blog/dich-vu-pad-printing-gia-cong-va-bao-gia-may-in-pad-2026"
+                target="_blank"
+                rel="noopener"
+                className="inline-flex items-center justify-center px-5 py-3.5 bg-slate-800 hover:bg-slate-700 text-white font-bold rounded-xl text-sm border border-slate-700 transition-colors"
+              >
+                Bảng Giá Máy Pad 2026
+              </a>
+            </div>
+          </div>
+        </section>
+
         {/* 9. CTA BANNER */}
         <div className="text-center bg-gradient-to-r from-blue-600 to-indigo-600 text-white p-10 rounded-3xl shadow-xl mb-16">
           <h2 className="text-2xl md:text-3xl font-bold text-white mb-4">

@@ -49,6 +49,16 @@ export default function Footer() {
               <li><Link href="/products/pad-printers" className="hover:text-orange-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2 text-orange-500" /> Máy In Tampon, Máy In Lụa &amp; Máy Ép Kim Sau In</Link></li>
               <li><Link href="/products/cij-ink" className="hover:text-orange-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2 text-orange-500" /> Mực In CIJ / TIJ Khô Nhanh &amp; Đầu In Công Nghiệp</Link></li>
               <li><Link href="/du-an" className="hover:text-orange-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2 text-orange-500" /> Dự Án Thực Tế &amp; Hồ Sơ Năng Lực Xưởng In VNPIS</Link></li>
+              <li>
+                <a
+                  href="https://vnpis.com/solutions/pad-printing"
+                  target="_blank"
+                  rel="noopener"
+                  className="hover:text-orange-400 transition-colors flex items-center font-semibold text-orange-300"
+                >
+                  <ArrowRight className="w-3 h-3 mr-2 text-orange-500" /> Hệ Sinh Thái Pad Printing (Máy &amp; Vật Tư) – VNPIS.COM
+                </a>
+              </li>
             </ul>
           </div>
 
