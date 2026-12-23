@@ -123,6 +123,7 @@ export default function RootLayout({
         </main>
         <Footer />
         <FloatingContact />
+        <Script src="https://hub.vnpis.com/widget.js" data-site="inanvnpis.com" data-color="#0f172a" strategy="afterInteractive" />
       </body>
     </html>
   );
